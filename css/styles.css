@@ -105,7 +105,7 @@ h3 {
 
 /* Testimonial */
 #Experience {
-  text-align: center;
+  padding: 3% 5%;
 }
 
 #testimonials {
@@ -183,11 +183,43 @@ background-color: #DA9100;
   margin: 20px 10px;
 }
 
-@media (max-width: 1028px) {
+/* Tablets and phones: the title columns stack below 992 */
+@media (max-width: 991px) {
   #title {
+    padding: 3% 6%;
+  }
+
+  .navbar {
+    padding-bottom: 5rem;
   }
 
   .title-image {
-    position: static;
+    width: 50%;
+    margin-top: 2rem;
+  }
+}
+
+/* Phones */
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.4rem;
+    white-space: normal;
+  }
+
+  .big-heading {
+    font-size: 2.6rem;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .nav-link {
+    font-size: 1.2rem;
+  }
+
+  #features {
+    padding: 7% 5%;
   }
 }
